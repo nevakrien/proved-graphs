@@ -1,0 +1,14 @@
+name = "proved-graphs"
+version = "0.1.0"
+defaultTargets = ["proved-graphs"]
+
+[[lean_lib]]
+name = "ProvedGraphs"
+
+[[lean_exe]]
+name = "proved-graphs"
+root = "Main"
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
